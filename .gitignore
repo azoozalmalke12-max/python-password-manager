@@ -1,0 +1,8 @@
+key.key
+salt.bin
+vault_check.bin
+passwords.json
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
